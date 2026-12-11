@@ -63,7 +63,7 @@ object Ec2 extends LazyLogging {
       * repositories.
       */
     def generalPurpose(vCPUs: Int = 8, mem: MemorySize = 32.gb): Strategy = {
-      Strategy("m6a", vCPUs, mem)
+      Strategy("m7a", vCPUs, mem)
     }
 
     /** Memory optimized instances are designed to deliver fast performance for workloads that
