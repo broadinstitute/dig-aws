@@ -70,7 +70,7 @@ object Ec2 extends LazyLogging {
       * process large data sets in memory.
       */
     def memoryOptimized(vCPUs: Int = 8, mem: MemorySize = 64.gb): Strategy = {
-      Strategy("r6a", vCPUs, mem)
+      Strategy("r7a", vCPUs, mem)
     }
 
     /** Compute Optimized instances are ideal for compute bound applications that benefit from
@@ -80,7 +80,7 @@ object Ec2 extends LazyLogging {
       * engines, machine learning inference and other compute intensive applications.
       */
     def computeOptimized(vCPUs: Int = 8, mem: MemorySize = 16.gb): Strategy = {
-      Strategy("c6a", vCPUs, mem)
+      Strategy("c7a", vCPUs, mem)
     }
 
     /** Accelerated computing instances use hardware accelerators, or co-processors, to perform
